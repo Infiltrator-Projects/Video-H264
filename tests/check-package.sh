@@ -6,7 +6,7 @@ export LC_ALL=C
 cd "$(dirname "$0")/.."
 readonly pkg=infiltrator-video-h264 version=$(<VERSION)
 readonly directory='/System/Resources/DataTypes/Video'
-readonly target="$directory/sample-video-h264.so"
+readonly target="$directory/video-h264.so"
 portable="dist/${pkg}_${version}_amd64.deb"
 run="dist/video-h264-$version-native-installer.run"
 work=$(mktemp -d)

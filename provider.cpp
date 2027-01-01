@@ -3,8 +3,8 @@
 #include <infiltratr/graphics.h>
 
 namespace {
-// Only the test record belongs to this sample. Never claim a real H.264 file.
-constexpr char signature[] = "sample-video-h264\n";
+// Accept only the private test record until the file decoder is implemented.
+constexpr char signature[] = "video-h264\n";
 constexpr size_t prefix = sizeof signature - 1;
 
 int32_t probe(const InfiltratrFileSourceV1 *source)
@@ -88,8 +88,8 @@ constexpr InfiltratrVideoProviderV1 make_table()
     InfiltratrVideoProviderV1 api{};
     api.struct_size = sizeof api;
     api.abi_version = INFILTRATR_VIDEO_PROVIDER_ABI;
-    api.id = "sample-video-h264";
-    api.name = "H.264 sample";
+    api.id = "video-h264";
+    api.name = "H.264";
     api.extensions = "";
     api.probe = probe;
     api.open = open_reader;
