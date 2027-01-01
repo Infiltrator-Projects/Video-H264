@@ -13,10 +13,10 @@ The test record consists of the ASCII string `video-h264`, one line feed and two
 
 ## Installation
 
-Choose either release asset. Both install one file at `/System/Resources/DataTypes/Video/video-h264.so`. The Debian package manager tracks the module under `infiltrator-video-h264`. Removing it leaves other providers in place.
+Choose either release asset. Both install one file at `/System/Resources/DataTypes/Video/video-h264.so`. The Debian package manager tracks the module under `video-h264`. Removing it leaves other providers in place.
 
-- For the prebuilt amd64 package, run `sudo dpkg --install ./infiltrator-video-h264_0.0.4_amd64.deb`.
-- For a local CPU build, run `bash ./video-h264-0.0.4-native-installer.run`. It fetches the exact public source commit, builds and tests the module, then installs a native package with the version suffix `+native1`. If build tools are missing, the installer lists them and stops.
+- For the prebuilt amd64 package, run `sudo dpkg --install ./video-h264_0.0.5_amd64.deb`.
+- For a local CPU build, run `bash ./video-h264-0.0.5-native-installer.run`. It fetches the exact public source commit, builds and tests the module, then installs a native package with the version suffix `+native1`. If build tools are missing, the installer lists them and stops.
 - To build without installing or changing system packages, add `--build-only --output ./packages` to the native installer command. The build needs Git, GNU Make, GCC, G++, binutils, coreutils and dpkg.
 
 Use `make release` from a clean, committed amd64 checkout to generate both files in `dist/`. Run `make check-package` to test the native download and both packages in a temporary installation root. Real H264 file support remains pending.
